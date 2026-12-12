@@ -1,6 +1,6 @@
 ## Hey, I'm Bogdan 👋
 
-I've been building apps since 2016. Mostly for iOS.
+Senior iOS engineer in Warsaw. Nine years building iOS apps, from startup MVPs to products with millions of daily users. After hours I build my own products end to end: backend, web, and homebrew for PS5, PS3 and Switch.
 
 ## gowithme.club
 
