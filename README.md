@@ -2,9 +2,17 @@
 
 I've been building apps since 2016. Mostly for iOS.
 
-## Projects
+## gowithme.club
 
-- [gowithme.club](https://gowithme.club)
+<a href="https://gowithme.club"><img src="https://gowithme.club/og/home.png?lang=en" alt="gowithme.club: your whole gaming history in one profile" width="340" align="right"></a>
+
+A free cross-platform game tracker I build and run: playtime, sessions and trophies from PlayStation, Steam, Xbox, Nintendo and jailbroken consoles in one profile.
+
+Open-source console apps: [PS5](https://github.com/gowithme-club/ps5-playtime-tracker) · [PS3](https://github.com/gowithme-club/ps3-playtime-tracker) · [Switch](https://github.com/gowithme-club/switch-playtime-tracker)
+<br clear="right">
+
+## Other projects
+
 - [citycinemadb.com](https://citycinemadb.com)
 - [tubefold.app](https://tubefold.app)
 - [dscontainer.app](https://dscontainer.app)
