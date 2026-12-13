@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Bogdan Bystritskiy&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 837, Total Commits  : 6782, Total PRs: 1504, Total Issues: 55, Contributed to (last year): 44</desc>
+        <desc id="descId">Total Stars Earned: 837, Total Commits  : 6810, Total PRs: 1518, Total Issues: 55, Contributed to (last year): 44</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 22.925748736081864;
+        stroke-dashoffset: 22.918432635845427;
       }
     }
   
